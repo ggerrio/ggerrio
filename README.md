@@ -52,6 +52,9 @@ End-to-end web apps, from admin panels to APIs and interactive dashboards.
 
 | Project | Description | Stack |
 |:--|:--|:--|
+| **[Patchwork](https://github.com/ggerrio/Patchwork)** | Event-driven self-healing DevOps pipeline that analyzes stack traces, verifies fixes in an isolated Docker sandbox, and opens human-reviewed PRs | `Python` |
+| **[Lee-Kuan-Yew-Chatbot](https://github.com/ggerrio/Lee-Kuan-Yew-Chatbot)** | AI-powered conversational application for the “What Would Lee Kuan Yew Do?” challenge | `Python` |
+| **[Automated-Refinancing-Call-System](https://github.com/ggerrio/Automated-Refinancing-Call-System)** | Automated voice outreach system for offering mortgage refinancing to prospective leads | `Python` |
 | **[WARAS_IoT](https://github.com/ggerrio/WARAS_IoT)** | End-to-end aquaculture IoT system with real-time water quality monitoring, remote actuators, and predictive analytics | `C++` `TypeScript` `Python` |
 | **[waras_esp32_firmware](https://github.com/ggerrio/waras_esp32_firmware)** | ESP32 firmware powering the WARAS monitoring suite | `C` |
 | **[enterprise-branch-growth-agents](https://github.com/ggerrio/enterprise-branch-growth-agents)** | Multi-agent framework for portfolio analysis, dealer volume optimization, and admin dashboards | `Python` `TypeScript` |
